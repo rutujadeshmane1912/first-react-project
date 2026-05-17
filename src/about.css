@@ -1,0 +1,55 @@
+ /* *{
+  margin: 0 20px;
+ }
+.img1{
+  width: 100%;
+  background-size: cover;
+  height: 100%;
+ 
+ 
+  
+  
+}
+.para2 img{
+  height: 400px;
+  width: 650px;
+ 
+
+} 
+.para1{
+  margin: auto;
+  width: 1200px;
+  
+}
+.para1 p{
+  gap: 30px;
+  margin: 60px;
+}
+.para3{
+  margin: auto;
+  width: 1200px;
+  
+}
+.para3 p{
+gap: 30px;
+  margin: 60px;
+}
+
+.para4 img{
+  height: 270px;
+}
+.para4 {
+  display: flex;
+  width: 100%;
+}
+.para4 div {
+  width:400px ;
+  
+  
+ margin: 0 auto;
+ 
+}
+
+  .sh2{
+  margin-left: 75px;
+}    */
